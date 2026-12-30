@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "This citation identifies the gokayfem fork. Please also cite the original project at https://github.com/marduk191/ComfyUI-Fluxpromptenhancer."
+title: "ComfyUI-Fluxpromptenhancer (gokayfem fork of marduk191/ComfyUI-Fluxpromptenhancer)"
+type: software
+authors:
+  - name: "marduk191/ComfyUI-Fluxpromptenhancer contributors"
+  - given-names: "Gökay"
+    family-names: "Aydoğan"
+    alias: gokayfem
+    affiliation: "fal.ai"
+    email: "gokay@fal.ai"
+    orcid: "https://orcid.org/0000-0002-2343-9433"
+    website: "https://www.researchgate.net/profile/Goekay-Aydogan-2"
+repository-code: "https://github.com/gokayfem/ComfyUI-Fluxpromptenhancer"
+url: "https://github.com/gokayfem/ComfyUI-Fluxpromptenhancer"
+date-released: 2024-09-05
+license: MIT

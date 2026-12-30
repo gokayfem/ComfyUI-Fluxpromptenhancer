@@ -88,3 +88,24 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - Thanks to the ComfyUI team for creating an extensible platform.
 - This project relies on the Hugging Face Transformers library for model loading and inference.
 
+## Citing this fork
+
+For the original work, please cite [marduk191/ComfyUI-Fluxpromptenhancer](https://github.com/marduk191/ComfyUI-Fluxpromptenhancer) and follow its citation instructions. Use the entry below to identify this fork.
+
+Fork maintained by [Gökay Aydoğan](https://www.researchgate.net/profile/Goekay-Aydogan-2) at [fal.ai](https://fal.ai) ([ORCID](https://orcid.org/0000-0002-2343-9433) · [gokay@fal.ai](mailto:gokay@fal.ai)).
+
+<details>
+<summary>📚 <i>BibTeX</i></summary>
+
+```bibtex
+@misc{aydogan2024comfyuifluxpromptenhancer,
+  author       = {{marduk191/ComfyUI-Fluxpromptenhancer contributors} and Gökay Aydoğan},
+  title        = {{ComfyUI-Fluxpromptenhancer (gokayfem fork of marduk191/ComfyUI-Fluxpromptenhancer)}},
+  year         = {2024},
+  howpublished = {\url{https://github.com/gokayfem/ComfyUI-Fluxpromptenhancer}},
+  note         = {GitHub fork of marduk191/ComfyUI-Fluxpromptenhancer, maintained by gokayfem},
+  url          = {https://github.com/gokayfem/ComfyUI-Fluxpromptenhancer}
+}
+```
+
+</details>
